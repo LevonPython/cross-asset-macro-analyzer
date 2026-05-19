@@ -49,19 +49,19 @@ Screenshots are documented **here in the README only** — they are **not** rend
 
 Hero, KPI cards, and layout.
 
-![Dashboard overview](dashboard/screenshots/Screenshot%201.png)
+![Dashboard overview](<dashboard/screenshots/Screenshot 1.png>)
 
 ### Macro decoupling
 
 Long-horizon dual-axis chart.
 
-![Macro decoupling chart](dashboard/screenshots/Screenshot%202.png)
+![Macro decoupling chart](<dashboard/screenshots/Screenshot 2.png>)
 
 ### Crisis stress
 
 2008 vs 2020 normalized paths.
 
-![Crisis stress charts](dashboard/screenshots/Screenshot%203.png)
+![Crisis stress charts](<dashboard/screenshots/Screenshot 3.png>)
 
 Screenshot assets live in [`dashboard/screenshots/`](dashboard/screenshots/).
 
